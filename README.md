@@ -32,7 +32,7 @@ In Claude on the web or desktop, open Customize > Plugins > Add > Add marketplac
 
 ## Connect
 
-The plugin adds the Solid Credit connector (`https://app.solidcredit.com/api/mcp`). Connect it, sign in to Solid Credit, and approve what Claude can read. To disconnect, open Profile → Applications in Solid Credit and select Disconnect.
+The plugin adds the Solid Credit connector (`https://app.solidcredit.com/api/mcp`). Connect it, sign in to Solid Credit, and approve what Claude can read. To disconnect, open Profile → AI assistants in Solid Credit and select Disconnect.
 
 - Documentation: https://www.solidcredit.com/mcp
 - Support: https://www.solidcredit.com/support
