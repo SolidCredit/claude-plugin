@@ -37,3 +37,7 @@ The plugin adds the Solid Credit connector (`https://app.solidcredit.com/api/mcp
 - Documentation: https://www.solidcredit.com/mcp
 - Support: https://www.solidcredit.com/support
 - Privacy policy: https://www.solidcredit.com/privacy
+
+## Not professional advice
+
+The plugin's answers are general information about your credit, not professional advice. They are not financial, legal, tax, or credit counseling advice. For advice about your situation, talk to a qualified professional.
