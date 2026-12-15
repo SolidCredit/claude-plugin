@@ -9,7 +9,7 @@
     {
       "name": "solid-credit",
       "source": "./",
-      "description": "Check your Equifax VantageScore 3.0 credit score, see what is on your credit reports, get a custom Credit Plan, and check your rent and bill reporting status and Solid Credit account."
+      "description": "Check your Equifax VantageScore 3.0 credit score, see what is on your credit reports, get a custom Credit Plan, check your rent and bill reporting status and Solid Credit account, freeze or unfreeze your credit at the bureaus you connected, and abandon a dispute you no longer want."
     }
   ]
 }
