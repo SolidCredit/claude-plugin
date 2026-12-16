@@ -30,23 +30,19 @@ New to Solid Credit? You can create an account when you connect.
 - What should I work on next in my Credit Plan?
 - Are there likely errors on my credit reports?
 
-## Install
+## Add the plugin
 
-In Claude Code:
-
-```
-/plugin install solid-credit --marketplace SolidCredit/claude-plugin
-```
+In Claude Code, open the plugin manager, add the marketplace `SolidCredit/claude-plugin`, and choose Solid Credit.
 
 In Claude on the web or desktop, open Customize > Plugins > Add > Add marketplace and enter `SolidCredit/claude-plugin`.
 
 ## Connect
 
-The plugin adds the Solid Credit connector (`https://app.solidcredit.com/api/mcp`). Connect it, sign in to Solid Credit, and approve what Claude can read and change. To disconnect, open Profile → AI assistants in Solid Credit and select Disconnect.
+The plugin adds the Solid Credit connector. Connect it, sign in to Solid Credit, and approve what Claude can read and change. To disconnect, open Profile → AI assistants in Solid Credit and select Disconnect.
 
-- Documentation: https://www.solidcredit.com/mcp
-- Support: https://www.solidcredit.com/support
-- Privacy policy: https://www.solidcredit.com/privacy
+- [Documentation](https://www.solidcredit.com/mcp)
+- [Support](https://www.solidcredit.com/support)
+- [Privacy policy](https://www.solidcredit.com/privacy)
 
 ## Not professional advice
 
